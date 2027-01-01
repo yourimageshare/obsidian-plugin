@@ -1,0 +1,10 @@
+{
+  "id": "yourimageshare",
+  "name": "YourImageShare",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.7",
+  "description": "Paste or drop an image, upload it, and get a link in your note. Works without an account.",
+  "author": "YourImageShare",
+  "authorUrl": "https://yourimageshare.com",
+  "isDesktopOnly": false
+}
